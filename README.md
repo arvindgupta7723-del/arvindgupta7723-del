@@ -26,5 +26,4 @@
 
 ## Connect With Me
 - GitHub: https://github.com/arvindgupta7723-del
-- LinkedIn: Add your LinkedIn profile link here
--
+- LinkedIn: https://www.linkedin.com/in/arvind-gupta-585a00430/
