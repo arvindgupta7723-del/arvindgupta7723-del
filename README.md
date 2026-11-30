@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I am Arvind Gupta 👋
 
-<!--
-**arvindgupta7723-del/arvindgupta7723-del** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+- B.Tech CSE Student at K.R. Mangalam University, Gurugram (Batch 2024-28)
+- Currently learning Python, Linux, Shell Scripting and Git/GitHub
+- Interested in Software Development and Cybersecurity
 
-Here are some ideas to get you started:
+## Technical Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Category | Technologies |
+|---|---|
+| Languages | Python, Bash |
+| Tools | Git, GitHub, VS Code |
+| Operating System | Linux |
+| Concepts | File Systems, REST APIs, Markdown |
+
+## Featured Projects
+- CSE103 Lab — LAB3
+- Python Lab — Lab Assignments
+- Git workflows and Markdown documentation
+
+## Currently Working On
+- Semester 1 lab projects
+- Improving Python programming skills
+- Learning Linux and Git
+
+## Connect With Me
+- GitHub: https://github.com/arvindgupta7723-del
+- LinkedIn: Add your LinkedIn profile link here
+-
